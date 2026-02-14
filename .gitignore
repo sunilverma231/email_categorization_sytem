@@ -6,6 +6,6 @@ dist/
 wheels/
 *.egg-info
 saved_model/
-
+data/*.csv
 # Virtual environments
 .venv
