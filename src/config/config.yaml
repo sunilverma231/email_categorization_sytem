@@ -1,0 +1,11 @@
+
+# Hugging Face lightweight transformer
+model_name: microsoft/MiniLM-L12-H384-uncased
+
+# Training
+epochs: 2             # 🔥 fast training on CPU
+batch_size: 16
+max_length: 128
+
+# Prediction
+confidence_threshold: 0.70
