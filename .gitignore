@@ -5,6 +5,7 @@ build/
 dist/
 wheels/
 *.egg-info
+saved_model/
 
 # Virtual environments
 .venv
