@@ -1,3 +1,9 @@
+# Ignore large model and optimizer files
+saved_model/**/*.pt
+saved_model/**/*.safetensors
+saved_model/**/*.pth
+saved_model/**/*.json
+saved_model/**/*.bin
 # Python-generated files
 __pycache__/
 *.py[oc]
